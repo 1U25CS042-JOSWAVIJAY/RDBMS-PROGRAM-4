@@ -1,8 +1,5 @@
--- Student Name:
--- Register No:
-
--- Create Course table
-
+CREATE DATABASE COLLEGEDB;
+USE COLLEGEDB;
 CREATE TABLE Course
 (
     CourseID INT(5),
@@ -12,8 +9,8 @@ CREATE TABLE Course
 );
 
 INSERT INTO Course VALUES
-(101,'Database Systems',4,1),
-(102,'Operating Systems',3,1),
-(103,'Computer Networks',4,2);
+(101,'Cyber Security',4,2),
+(102,'Computer Systems',3,1),
+(103,'System Networks',4,3);
 
 DESCRIBE Course;
